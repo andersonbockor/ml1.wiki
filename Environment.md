@@ -2,7 +2,7 @@ Environment
 
 1: Instalar Python 3 
 - https://python.org.br/instalacao-mac/ OR
-- Baixar em ttps://www.python.org/downloads/mac-osx/
+- Baixar em https://www.python.org/downloads/mac-osx/
 
 2: Instalar Pip (gerenciador de pacotes)
 - Passos em https://python.org.br/instalacao-mac/
