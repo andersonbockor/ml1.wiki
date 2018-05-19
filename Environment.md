@@ -34,8 +34,9 @@ https://code.visualstudio.com/docs/python/linting
 
 To select a specific interpreter, select the Python: Select Interpreter command from the Command Palette (⇧⌘P).
 
-
-
-
 Úteis:
 https://www.macobserver.com/tmo/article/how-to-upgrade-your-mac-to-python-3
+
+10: Anaconda (The Most Popular Python Data Science Platform)
+
+https://www.anaconda.com/download/#macos
