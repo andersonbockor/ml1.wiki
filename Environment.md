@@ -40,3 +40,4 @@ https://www.macobserver.com/tmo/article/how-to-upgrade-your-mac-to-python-3
 10: Anaconda (The Most Popular Python Data Science Platform)
 
 https://www.anaconda.com/download/#macos
+Instruções em: https://conda.io/docs/user-guide/install/macos.html
