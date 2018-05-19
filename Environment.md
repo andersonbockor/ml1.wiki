@@ -26,7 +26,7 @@ Environment
 - https://github.com/EngSoft-Grupo2/gatopreto/wiki/Como-usar-e-configurar-o-Visual-Studio-Code-com-o-Git
 - https://git-lfs.github.com/
 
-8: Lint for Python:
+8: Linter for Python:
 
 https://code.visualstudio.com/docs/python/linting
 
