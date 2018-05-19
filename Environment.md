@@ -9,10 +9,19 @@ Environment
 - É necessário instalar outras ferramentas para Mac (será solicitado automaticamente) como "Command Line Developer Tools"
 
 3: Instalar VSCode
+- https://code.visualstudio.com/docs/?dv=osx
+
+4: Instalar Python extension
+
 - https://code.visualstudio.com/docs/python/python-tutorial
+- https://marketplace.visualstudio.com/items?itemName=ms-python.python
 
+5: Git Client for Mac:
+- https://git-scm.com/downloads
 
-4: Lint
+6: Criar conta no Git (github.com)
+
+7: Lint for Python:
 
 https://code.visualstudio.com/docs/python/linting
 
