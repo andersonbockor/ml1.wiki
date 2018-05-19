@@ -21,9 +21,18 @@ Environment
 
 6: Criar conta no Git (github.com)
 
-7: Lint for Python:
+7: Instalar git-lfs 
+
+- https://github.com/EngSoft-Grupo2/gatopreto/wiki/Como-usar-e-configurar-o-Visual-Studio-Code-com-o-Git
+- https://git-lfs.github.com/
+
+8: Lint for Python:
 
 https://code.visualstudio.com/docs/python/linting
+
+9: Especificar interpretador no VSCode.
+
+To select a specific interpreter, select the Python: Select Interpreter command from the Command Palette (⇧⌘P).
 
 
 
